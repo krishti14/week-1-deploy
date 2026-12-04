@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Student Reset Kit | Krishti Patel</title>
-<meta name="description" content="Student Reset Kit is a planning kit that helps college students organize assignments, plan study sessions, and track habits.">
-<style>
   :root {
     --paper: #f5f7fb;
     --card: #ffffff;
@@ -112,72 +104,42 @@
     .btn { display: block; text-align: center; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
-</head>
-<body>
 
-<header>
-  <div class="wrap bar">
-    <span class="author">Krishti Patel</span>
-    <span class="assignment">Week 1 First Deploy assignment</span>
-  </div>
-</header>
-
-<main class="wrap">
-  <div class="hero">
-    <h1>Student Reset Kit</h1>
-    <p class="lede">A planning kit that helps college students organize assignments, plan study sessions, and track habits.</p>
-    <a class="btn" href="#kit">See what's in the kit</a>
-
-    <div class="week" aria-label="Example week from the kit">
-      <div class="day"><h3>Mon</h3><span class="chip">Essay outline due</span><span class="chip study">Study: Bio, 2 hrs</span><span class="chip habit">Walk</span></div>
-      <div class="day"><h3>Tue</h3><span class="chip">Problem set 4</span><span class="chip study">Study: Stats, 1 hr</span><span class="chip habit">Sleep by 11</span></div>
-      <div class="day"><h3>Wed</h3><span class="chip">Lab report draft</span><span class="chip study">Study: Bio, 90 min</span><span class="chip habit">Walk</span></div>
-      <div class="day"><h3>Thu</h3><span class="chip">Quiz review</span><span class="chip study">Study: Stats, 2 hrs</span><span class="chip habit">Sleep by 11</span></div>
-      <div class="day"><h3>Fri</h3><span class="chip">Essay final due</span><span class="chip study">Light review</span><span class="chip habit">Walk</span></div>
-    </div>
-  </div>
-
-  <section>
-    <div class="about">
-      <h2>What it is</h2>
-      <p>Student Reset Kit gives you one place to see what's due, when you'll work on it, and the habits that keep you going. Start any week with a clear plan instead of a pile of deadlines.</p>
-    </div>
-  </section>
-
-  <section id="kit">
-    <h2>What's in the kit</h2>
-    <p class="intro">Three tools that work together, so your assignments, study time, and routines all fit on the same page.</p>
-    <div class="features">
-      <article class="feature">
-        <h3>Organize assignments</h3>
-        <p>List every assignment with its course and due date, then sort by what's due first so nothing sneaks up on you.</p>
-      </article>
-      <article class="feature study">
-        <h3>Plan study sessions</h3>
-        <p>Break big tasks into focused sessions and place them on your week, with time set aside for each course.</p>
-      </article>
-      <article class="feature habits">
-        <h3>Track habits</h3>
-        <p>Check off the small routines that matter, like sleep, movement, and breaks, and see your streak build.</p>
-        <div class="dots" aria-label="Example habit streak: five of seven days done">
-          <span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section>
-    <div class="closing">
-      <h2>Reset your week</h2>
-      <p>Pick one assignment, schedule one study session, and check off one habit today. That's the whole reset.</p>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">Built by Krishti Patel for the Week 1 First Deploy assignment.</div>
-</footer>
-
-</body>
-</html>
+.bar nav { display: flex; gap: 18px; }
+.bar nav a { color: white; font-weight: 650; }
+.closing .btn { margin-top: 18px; }
+.app-main { padding-top: 48px; padding-bottom: 56px; }
+.app-main h1 { font-size: clamp(2rem, 7vw, 3.25rem); max-width: none; }
+.account-card { max-width: 460px; }
+.panel { margin-top: 22px; padding: 22px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+label { display: grid; gap: 4px; font-weight: 650; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; min-width: 0; padding: 9px 10px; color: var(--ink); border: 1px solid #9aa6cb; border-radius: 7px; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .7; }
+button.btn { border: 0; }
+.button-light { background: #eef1fb; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-weight: 650; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.form-stack { display: grid; gap: 14px; }
+.form-stack p { margin: 0; }
+.muted { color: var(--muted); }
+.actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.planner-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+.planner-head p { margin-top: 0; }
+.field-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; align-items: end; gap: 10px; padding: 12px 0; }
+.field-row + .field-row { border-top: 1px solid var(--line); }
+.form-section { margin: 24px 0; }
+.form-section p { margin: 0 0 8px; color: var(--muted); }
+.status { min-height: 1.5em; margin: 10px 0 0; }
+.status[data-error="true"] { color: #a42131; }
+.plan-results { padding: 18px 20px; border-radius: var(--radius); border: 1px solid var(--line); background: #f7f9ff; }
+.plan-results li { margin: 0 0 12px; }
+.plan-results li p { margin: 0; }
+[hidden] { display: none !important; }
+@media (max-width: 660px) {
+  .field-row { grid-template-columns: 1fr 1fr; }
+  .app-main { padding-top: 30px; }
+}
+.field-row { align-items: start; }
+.field-row .remove { align-self: start; margin-top: 29px; }
+.field-row textarea { resize: vertical; }

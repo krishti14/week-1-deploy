@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account | Student Reset Kit</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/account.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="author" href="/" style="color:white">Student Reset Kit</a></div></header>
+<main class="wrap app-main">
+  <div class="panel account-card">
+    <h1 id="heading">Your account</h1>
+    <form id="account" class="form-stack">
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>Password <input name="password" type="password" minlength="8" maxlength="128" required></label>
+      <button class="btn" type="submit">Continue</button>
+      <p class="status" id="status" role="status"></p>
+      <p><a id="switch" href="/signup">Create an account</a></p>
+    </form>
+  </div>
+</main>
+</body>
+</html>

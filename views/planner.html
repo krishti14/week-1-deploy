@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your study planner | Student Reset Kit</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/planner-ui.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="author" href="/" style="color:white">Student Reset Kit</a></div></header>
+<main class="wrap app-main">
+  <div class="planner-head">
+    <div>
+      <h1>Your study planner</h1>
+      <p class="muted" id="account-label"></p>
+    </div>
+    <div class="actions" id="account-actions" hidden>
+      <button class="button-light" type="button" id="upgrade">Upgrade to Plus</button>
+      <button class="button-light" type="button" id="logout">Log out</button>
+    </div>
+  </div>
+  <p class="status" id="account-status" role="status">Loading your account…</p>
+  <form class="panel" id="study-form" hidden>
+    <div class="actions">
+      <button type="button" class="button-light" id="example">Fill in an example</button>
+    </div>
+    <div class="form-section">
+      <h2>Exams</h2>
+      <p>List your upcoming exams and the topics you need to review.</p>
+      <div id="exams"></div>
+      <button type="button" class="button-light" id="add-exam">Add an exam</button>
+    </div>
+    <div class="form-section">
+      <h2>Available study blocks</h2>
+      <p>Add the times you actually have free around class and work.</p>
+      <div id="blocks"></div>
+      <button type="button" class="button-light" id="add-block">Add a study block</button>
+    </div>
+    <button class="btn" id="generate" type="submit">Generate my plan</button>
+    <p class="status" id="plan-status" role="status"></p>
+  </form>
+  <section class="panel plan-results" id="result" hidden aria-labelledby="result-heading">
+    <h2 id="result-heading">Your study plan</h2>
+    <p id="summary"></p>
+    <ol id="sessions"></ol>
+  </section>
+</main>
+<template id="exam-template">
+  <div class="field-row">
+    <label>Course <input name="course" maxlength="80" required placeholder="Statistics"></label>
+    <label>Exam date <input name="date" type="date" required></label>
+    <label>Topics <textarea name="topics" rows="2" maxlength="500" required placeholder="Bayes, Poisson"></textarea></label>
+    <button type="button" class="button-light remove" aria-label="Remove exam">Remove</button>
+  </div>
+</template>
+<template id="block-template">
+  <div class="field-row">
+    <label>Date <input name="date" type="date" required></label>
+    <label>Start time <input name="start" type="time" required></label>
+    <label>Minutes <input name="minutes" type="number" min="15" max="360" step="1" required></label>
+    <button type="button" class="button-light remove" aria-label="Remove study block">Remove</button>
+  </div>
+</template>
+</body>
+</html>

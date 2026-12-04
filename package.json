@@ -1,0 +1,31 @@
+{
+  "name": "student-reset-kit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.local index.js",
+    "db:setup": "node --env-file-if-exists=.env.local scripts/setup-db.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krishti14/week-1-deploy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/krishti14/week-1-deploy/issues"
+  },
+  "homepage": "https://github.com/krishti14/week-1-deploy#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "stripe": "^23.2.0"
+  },
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  }
+}
